@@ -1,0 +1,34 @@
+# Strategy Voilà
+
+> Strategy Voilà is the AI automation practice of Marcelo Lombardi, a software architect. He automates day-to-day operations for businesses and professionals with AI (messaging and WhatsApp, phone answering, repetitive tasks and customer follow-up) and teaches clients to run the tools themselves.
+
+Key facts:
+
+- Offer: custom AI automation for businesses and professionals, plus AI strategy and training.
+- Approach: assessment, then implementation, then training. Marcelo chooses and configures the right tools for each case and handles the technical setup himself, including remote configuration when needed.
+- Ownership: clients keep their own accounts, data and subscriptions to third-party platforms, which they contract and pay for directly.
+- Languages: Spanish (Argentina) at /es/ (default) and English (United States) at /en/.
+- Contact: marcelo@strategyvoila.com or the contact form on the home page. Spanish-speaking visitors can also write on WhatsApp.
+
+## Services
+
+- Messaging and WhatsApp automation: customers get answers and book appointments on their own; the owner steps in only when needed.
+- Automated phone answering: calls answered 24/7 so no inquiry is missed after hours.
+- Operations automation: data entry, reports, surveys and forms, and repeated answers.
+- AI strategy and training: choosing the AI tools that fit the client's goals and teaching them to use them.
+- Customer follow-up automation: every inquiry is logged and followed up automatically.
+
+## Pages
+
+- [Inicio (español)](https://strategyvoila.com/es/): servicios, cómo funciona, trayectoria y formulario de contacto.
+- [Home (English)](https://strategyvoila.com/en/): services, how it works, background and contact form.
+- [Sobre Marcelo Lombardi (español)](https://strategyvoila.com/es/about/): su historia completa, trabajando con IA desde 1994.
+- [About Marcelo Lombardi (English)](https://strategyvoila.com/en/about/): his full story, working with AI since 1994 (natural language processing), then software architecture, and today AI automation and strategy.
+
+## Optional
+
+- [Política de privacidad](https://strategyvoila.com/es/privacy/)
+- [Privacy policy](https://strategyvoila.com/en/privacy/)
+- [Términos de servicio](https://strategyvoila.com/es/terms/)
+- [Terms of service](https://strategyvoila.com/en/terms/)
+- [Sitemap](https://strategyvoila.com/sitemap.xml)
