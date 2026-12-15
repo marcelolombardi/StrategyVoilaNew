@@ -1,51 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://strategyvoila.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/es/about/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/about/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/about/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/about/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/en/about/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/about/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/about/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/about/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/es/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/privacy/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/privacy/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/en/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/privacy/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/privacy/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/es/terms/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/terms/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/terms/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/terms/" />
-  </url>
-  <url>
-    <loc>https://strategyvoila.com/en/terms/</loc>
-    <xhtml:link rel="alternate" hreflang="es-AR" href="https://strategyvoila.com/es/terms/" />
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://strategyvoila.com/en/terms/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://strategyvoila.com/es/terms/" />
+    <loc>https://strategyvoila.com/</loc>
   </url>
 </urlset>
