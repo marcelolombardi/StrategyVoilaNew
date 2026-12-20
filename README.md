@@ -8,7 +8,7 @@ AIOPresence ASP.NET project (Pages/strategyvoila), with AIO Presence references 
 
 | URL | File |
 |---|---|
-| `/` | `index.html` — redirects to `/es/` (es-AR is the default) |
+| `/` | `index.html` — an exact copy of `es/index.html` (canonical → `/es/`), so crawlers and AI tools that open the bare domain get the full page. **Whenever you edit `es/index.html`, copy it over `index.html`.** |
 | `/es/`, `/en/` | home |
 | `/es/about/`, `/en/about/` | about |
 | `/es/privacy/`, `/en/privacy/` | privacy policy |
@@ -27,6 +27,11 @@ Also: `sitemap.xml`, `robots.txt`, `llms.txt`, `CNAME` (strategyvoila.com), `.no
    Custom domain: `strategyvoila.com`, then tick *Enforce HTTPS*.
 3. **DNS:** A records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`,
    `185.199.111.153`; CNAME `www` → `<username>.github.io`.
+
+## Optional: real 301 for `/`
+
+GitHub Pages can't send 301s. If you'd rather have `/` redirect, add a Cloudflare Redirect Rule
+(`https://strategyvoila.com/` → `https://strategyvoila.com/es/`, 301) and the copy in `index.html` simply stops being served.
 
 ## Cache busting
 
