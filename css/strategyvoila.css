@@ -151,6 +151,7 @@ h3 { font-size: 1.35rem; line-height: 1.25; }
 .steps li::before { content: counter(step); display: block; font: 700 3.4rem/1 var(--serif); color: rgba(255,255,255,.9); margin-bottom: 14px; }
 .steps h3 { color: #fff; font-size: 1.5rem; }
 .steps p { margin-top: 10px; color: rgba(255,255,255,.92); }
+.steps .thesis { margin-top: 28px; max-width: 46ch; font-size: clamp(1.25rem, 2vw, 1.5rem); line-height: 1.55; }
 
 /* Services */
 .services { padding: 104px 0; }
