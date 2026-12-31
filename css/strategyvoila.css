@@ -182,6 +182,7 @@ h3 { font-size: 1.35rem; line-height: 1.25; }
 .about p { margin-top: 20px; font-size: 1.15rem; line-height: 1.75; max-width: 54ch; }
 .about p.about-name { margin-top: 14px; font-size: 1rem; letter-spacing: .02em; color: #cfcfcf; }
 .about p.about-name strong { color: #fff; font-weight: 600; }
+.about p.about-credentials { font-size: 1rem; color: #cfcfcf; }
 .about-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 .icon { width: 20px; height: 20px; flex: none; fill: currentColor; }
 .button-outline, .button-outline:hover { background: transparent; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .6); }
@@ -344,6 +345,9 @@ h3 { font-size: 1.35rem; line-height: 1.25; }
 .profile-photo img { position: relative; width: 100%; border-radius: 0 120px 0 0; filter: grayscale(1); box-shadow: 0 24px 60px rgba(40, 10, 10, .28); }
 
 .story { padding: 96px 0 104px; background: var(--mist); }
+.story-intro { max-width: 780px; margin: 0 auto 72px; padding-left: 56px; }
+.story-intro p { font-size: 1.1rem; line-height: 1.8; max-width: 65ch; }
+.story-intro p + p { margin-top: 18px; }
 .timeline { position: relative; max-width: 780px; margin: 0 auto; padding-left: 56px; }
 .timeline::before { content: ""; position: absolute; left: 11px; top: 10px; bottom: 10px; width: 2px; background: linear-gradient(180deg, var(--red), rgba(216, 38, 31, .15)); }
 .milestone { position: relative; padding-bottom: 64px; }
@@ -379,6 +383,8 @@ h3 { font-size: 1.35rem; line-height: 1.25; }
     .reflection { padding: 72px 0; }
 }
 @media (max-width: 520px) {
+    .story-intro { padding-left: 0; margin-bottom: 56px; }
+    .story-intro p { font-size: 1.05rem; line-height: 1.75; }
     .timeline { padding-left: 40px; }
     .timeline::before { left: 7px; }
     .milestone::before { left: -40px; width: 16px; height: 16px; box-shadow: inset 0 0 0 4px var(--red); }
