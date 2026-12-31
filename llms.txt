@@ -14,7 +14,7 @@ Key facts:
 
 - Decide: Strategy & Advisory. Where AI strengthens the business, where it threatens it, and what to do first.
 - Protect: Governance & Privacy. Which data, models and decisions stay under the client's control, with clear rules for the rest.
-- Build: Custom Systems & Training. Putting the strategy to work, from customer service to daily operations. The first automation is built together, so the client can build the next one.
+- Build: Custom Systems & Training. Putting the strategy to work, from customer service to daily operations, and teaching the team to run it.
 
 ## Pages
 
